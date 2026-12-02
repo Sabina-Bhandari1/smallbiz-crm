@@ -1,9 +1,9 @@
 services:
   - type: web
-    name: smallbiz-crm-demo
+    name: smallbiz-crm
     runtime: node
     plan: free
-    region: frankfurt
+    region: virginia
     branch: main
     buildCommand: npm ci --include=dev && npm run build && npm exec --workspace server -- prisma generate
     startCommand: npm run db:push --workspace server -- --skip-generate && npm run db:seed --workspace server -- --if-missing && npm run start --workspace server
@@ -24,10 +24,10 @@ services:
       - key: DEMO_EMAIL
         value: tutor-demo@example.com
       - key: DEMO_PASSWORD
-        sync: false
+        generateValue: true
 
 databases:
   - name: smallbiz-crm-demo-db
     plan: free
-    region: frankfurt
+    region: virginia
     ipAllowList: []

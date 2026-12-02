@@ -62,9 +62,9 @@ Overdue totals now count every incomplete task due before the current UTC date, 
 
 The root `render.yaml` defines a single web service for the React build and
 Express API, plus a separate PostgreSQL database for synthetic records. Connect
-this repository in Render and create a Blueprint from the `main` branch. Set
-`DEMO_PASSWORD` to a new random password when prompted. Render generates
-`JWT_SECRET` and supplies the database URL from the connected database.
+this repository in Render and create a Blueprint from the `main` branch. Render
+generates `DEMO_PASSWORD` and `JWT_SECRET` when absent, and supplies the database
+URL from the connected database.
 
 The first startup creates the schema and seeds the workspace for
 `tutor-demo@example.com`. Later startups reuse that workspace and preserve its
