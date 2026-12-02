@@ -1,4 +1,5 @@
 import 'dotenv/config';
+import { fileURLToPath } from 'node:url';
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
@@ -10,11 +11,15 @@ import { z, ZodError } from 'zod';
 import { summarise, isDateOnly } from './rules.js';
 const db = new PrismaClient();
 const app = express();
+const hostedDemo = process.env.HOSTED_DEMO === 'true';
+if (hostedDemo) app.set('trust proxy', 1);
 app.use(helmet());
-app.use(cors({origin:process.env.CLIENT_ORIGIN || 'http://localhost:5173'}));
+if (!hostedDemo) {
+  app.use(cors({origin:process.env.CLIENT_ORIGIN || 'http://localhost:5173'}));
+}
 app.use(express.json({limit:'100kb'}));
 const secret = process.env.JWT_SECRET;
-if (!secret || secret.length < 24) throw new Error('Set a strong JWT_SECRET in server/.env');
+if (!secret || secret.length < 24) throw new Error('Set a strong JWT_SECRET in the server environment');
 const wrap = fn => (req,res,next)=>Promise.resolve(fn(req,res,next)).catch(next);
 const tokenFor = user => jwt.sign({sub:user.id},secret,{expiresIn:'8h'});
 const auth = wrap(async(req,res,next)=>{
@@ -31,6 +36,7 @@ const opportunitySchema=z.object({title:string.min(1).max(160),customerId:string
 const taskSchema=z.object({title:string.min(1).max(160),customerId:z.string().optional().nullable(),description:optional,priority:z.enum(['Low','Medium','High']).default('Medium'),status:z.enum(['Pending','In Progress','Completed']).default('Pending'),dueDate:calendarDate});
 const date = value => value ? new Date(value+'T12:00:00.000Z') : null;
 app.post('/api/auth/register',rateLimit({windowMs:15*60*1000,limit:15}),wrap(async(req,res)=>{
+ if (hostedDemo) return res.status(403).json({error:'Registration is disabled for the tutor demo'});
  const body=z.object({name:string.min(2).max(100),email:z.string().email(),password:z.string().min(10).max(100)}).parse(req.body);
  const email=body.email.toLowerCase();
  if(await db.user.findUnique({where:{email}})) return res.status(409).json({error:'Email already registered'});
@@ -91,9 +97,18 @@ app.get('/api/summary',auth,wrap(async(req,res)=>{
  ]);
  res.json(summarise(customers,opportunities,tasks));
 }));
+if (hostedDemo) {
+  app.get('/healthz', wrap(async (_req, res) => {
+    await db.$queryRaw`SELECT 1`;
+    res.json({status:'ok'});
+  }));
+  app.use('/api', (_req, res) => res.status(404).json({error:'API route not found'}));
+  app.use(express.static(fileURLToPath(new URL('../../client/dist/', import.meta.url))));
+}
 app.use((err,req,res,next)=>{
  if(err instanceof ZodError) return res.status(400).json({error:err.issues.map(i=>`${i.path.join('.')}: ${i.message}`).join('; ')});
  console.error(err);
  res.status(500).json({error:'Server error'});
 });
-app.listen(Number(process.env.PORT||4000),()=>console.log('CRM API listening on port '+(process.env.PORT||4000)));
+const port = Number(process.env.PORT || 4000);
+app.listen(port, '0.0.0.0', () => console.log('CRM API listening on port ' + port));

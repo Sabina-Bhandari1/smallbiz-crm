@@ -57,3 +57,21 @@ The docs directory contains blank forms for backlog, sprint commitments, burndow
 
 ### Updated limitations
 Overdue totals now count every incomplete task due before the current UTC date, independent of the five-item upcoming list. Date inputs are checked for valid calendar dates. The seed and selected reporting outputs were verified locally on macOS. See docs/VALIDATION.md for the observed comparison and remaining limitations. This remains an academic prototype.
+
+## Tutor demo on Render
+
+The root `render.yaml` defines a single web service for the React build and
+Express API, plus a separate PostgreSQL database for synthetic records. Connect
+this repository in Render and create a Blueprint from the `main` branch. Set
+`DEMO_PASSWORD` to a new random password when prompted. Render generates
+`JWT_SECRET` and supplies the database URL from the connected database.
+
+The first startup creates the schema and seeds the workspace for
+`tutor-demo@example.com`. Later startups reuse that workspace and preserve its
+records. Public registration is disabled in this deployment. Keep the demo
+password in Render's environment settings and share it privately with the
+reviewer. Share the web service URL once login and the Reports page have been
+checked in a private browser window.
+
+The free database expires after 30 days. Confirm access through the marking
+period before relying on the live link.
