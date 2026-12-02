@@ -1,0 +1,14 @@
+✔ valid calendar dates (1.801225ms)
+✔ empty workspace (0.349315ms)
+✔ closed sales excluded and cents preserved (0.375503ms)
+✔ overdue count includes more than five; today not overdue; completed excluded (0.399179ms)
+✔ task completion changes counts (0.320122ms)
+✔ 450 fictional records have valid links and reports match independent reference (5.40157ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 163.017687

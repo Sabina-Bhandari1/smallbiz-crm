@@ -1,0 +1,63 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+model User {
+ id String @id @default(cuid())
+ name String
+ email String @unique
+ passwordHash String
+ createdAt DateTime @default(now())
+ customers Customer[]
+ opportunities Opportunity[]
+ tasks Task[]
+}
+model Customer {
+ id String @id @default(cuid())
+ ownerId String
+ owner User @relation(fields:[ownerId],references:[id],onDelete:Cascade)
+ name String
+ email String?
+ phone String?
+ company String?
+ status String @default("Active")
+ notes String?
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+ opportunities Opportunity[]
+ tasks Task[]
+ @@index([ownerId])
+}
+model Opportunity {
+ id String @id @default(cuid())
+ ownerId String
+ owner User @relation(fields:[ownerId],references:[id],onDelete:Cascade)
+ customerId String
+ customer Customer @relation(fields:[customerId],references:[id],onDelete:Restrict)
+ title String
+ estimatedValue Decimal @db.Decimal(12,2)
+ status String @default("New")
+ expectedCloseDate DateTime?
+ notes String?
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+ @@index([ownerId])
+}
+model Task {
+ id String @id @default(cuid())
+ ownerId String
+ owner User @relation(fields:[ownerId],references:[id],onDelete:Cascade)
+ customerId String?
+ customer Customer? @relation(fields:[customerId],references:[id],onDelete:SetNull)
+ title String
+ description String?
+ priority String @default("Medium")
+ status String @default("Pending")
+ dueDate DateTime
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+ @@index([ownerId])
+}

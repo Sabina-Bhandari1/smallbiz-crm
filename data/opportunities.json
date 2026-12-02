@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "S001",
+    "customerId": "C001",
+    "title": "Demo opportunity 1",
+    "estimatedValue": 100,
+    "status": "New",
+    "expectedCloseDate": "2026-12-01",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S002",
+    "customerId": "C002",
+    "title": "Demo opportunity 2",
+    "estimatedValue": 113.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-02",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S003",
+    "customerId": "C003",
+    "title": "Demo opportunity 3",
+    "estimatedValue": 127.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-03",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S004",
+    "customerId": "C004",
+    "title": "Demo opportunity 4",
+    "estimatedValue": 141.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-04",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S005",
+    "customerId": "C005",
+    "title": "Demo opportunity 5",
+    "estimatedValue": 155,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-05",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S006",
+    "customerId": "C006",
+    "title": "Demo opportunity 6",
+    "estimatedValue": 168.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-06",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S007",
+    "customerId": "C007",
+    "title": "Demo opportunity 7",
+    "estimatedValue": 182.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-07",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S008",
+    "customerId": "C008",
+    "title": "Demo opportunity 8",
+    "estimatedValue": 196.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-08",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S009",
+    "customerId": "C009",
+    "title": "Demo opportunity 9",
+    "estimatedValue": 210,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-09",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S010",
+    "customerId": "C010",
+    "title": "Demo opportunity 10",
+    "estimatedValue": 223.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-10",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S011",
+    "customerId": "C011",
+    "title": "Demo opportunity 11",
+    "estimatedValue": 237.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-11",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S012",
+    "customerId": "C012",
+    "title": "Demo opportunity 12",
+    "estimatedValue": 251.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-12",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S013",
+    "customerId": "C013",
+    "title": "Demo opportunity 13",
+    "estimatedValue": 265,
+    "status": "New",
+    "expectedCloseDate": "2026-12-13",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S014",
+    "customerId": "C014",
+    "title": "Demo opportunity 14",
+    "estimatedValue": 278.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-14",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S015",
+    "customerId": "C015",
+    "title": "Demo opportunity 15",
+    "estimatedValue": 292.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-15",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S016",
+    "customerId": "C016",
+    "title": "Demo opportunity 16",
+    "estimatedValue": 306.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-16",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S017",
+    "customerId": "C017",
+    "title": "Demo opportunity 17",
+    "estimatedValue": 320,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-17",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S018",
+    "customerId": "C018",
+    "title": "Demo opportunity 18",
+    "estimatedValue": 333.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-18",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S019",
+    "customerId": "C019",
+    "title": "Demo opportunity 19",
+    "estimatedValue": 347.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-19",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S020",
+    "customerId": "C020",
+    "title": "Demo opportunity 20",
+    "estimatedValue": 361.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-20",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S021",
+    "customerId": "C021",
+    "title": "Demo opportunity 21",
+    "estimatedValue": 375,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-21",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S022",
+    "customerId": "C022",
+    "title": "Demo opportunity 22",
+    "estimatedValue": 388.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-22",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S023",
+    "customerId": "C023",
+    "title": "Demo opportunity 23",
+    "estimatedValue": 402.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-23",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S024",
+    "customerId": "C024",
+    "title": "Demo opportunity 24",
+    "estimatedValue": 416.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-24",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S025",
+    "customerId": "C025",
+    "title": "Demo opportunity 25",
+    "estimatedValue": 430,
+    "status": "New",
+    "expectedCloseDate": "2026-12-25",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S026",
+    "customerId": "C026",
+    "title": "Demo opportunity 26",
+    "estimatedValue": 443.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-26",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S027",
+    "customerId": "C027",
+    "title": "Demo opportunity 27",
+    "estimatedValue": 457.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-27",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S028",
+    "customerId": "C028",
+    "title": "Demo opportunity 28",
+    "estimatedValue": 471.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-28",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S029",
+    "customerId": "C029",
+    "title": "Demo opportunity 29",
+    "estimatedValue": 485,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-29",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S030",
+    "customerId": "C030",
+    "title": "Demo opportunity 30",
+    "estimatedValue": 498.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-30",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S031",
+    "customerId": "C031",
+    "title": "Demo opportunity 31",
+    "estimatedValue": 512.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-31",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S032",
+    "customerId": "C032",
+    "title": "Demo opportunity 32",
+    "estimatedValue": 526.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2027-01-01",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S033",
+    "customerId": "C033",
+    "title": "Demo opportunity 33",
+    "estimatedValue": 540,
+    "status": "Proposal",
+    "expectedCloseDate": "2027-01-02",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S034",
+    "customerId": "C034",
+    "title": "Demo opportunity 34",
+    "estimatedValue": 553.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2027-01-03",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S035",
+    "customerId": "C035",
+    "title": "Demo opportunity 35",
+    "estimatedValue": 567.5,
+    "status": "Won",
+    "expectedCloseDate": "2027-01-04",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S036",
+    "customerId": "C036",
+    "title": "Demo opportunity 36",
+    "estimatedValue": 581.25,
+    "status": "Lost",
+    "expectedCloseDate": "2027-01-05",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S037",
+    "customerId": "C037",
+    "title": "Demo opportunity 37",
+    "estimatedValue": 595,
+    "status": "New",
+    "expectedCloseDate": "2027-01-06",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S038",
+    "customerId": "C038",
+    "title": "Demo opportunity 38",
+    "estimatedValue": 608.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2027-01-07",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S039",
+    "customerId": "C039",
+    "title": "Demo opportunity 39",
+    "estimatedValue": 622.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2027-01-08",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S040",
+    "customerId": "C040",
+    "title": "Demo opportunity 40",
+    "estimatedValue": 636.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2027-01-09",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S041",
+    "customerId": "C041",
+    "title": "Demo opportunity 41",
+    "estimatedValue": 650,
+    "status": "Won",
+    "expectedCloseDate": "2027-01-10",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S042",
+    "customerId": "C042",
+    "title": "Demo opportunity 42",
+    "estimatedValue": 663.75,
+    "status": "Lost",
+    "expectedCloseDate": "2027-01-11",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S043",
+    "customerId": "C043",
+    "title": "Demo opportunity 43",
+    "estimatedValue": 677.5,
+    "status": "New",
+    "expectedCloseDate": "2027-01-12",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S044",
+    "customerId": "C044",
+    "title": "Demo opportunity 44",
+    "estimatedValue": 691.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2027-01-13",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S045",
+    "customerId": "C045",
+    "title": "Demo opportunity 45",
+    "estimatedValue": 705,
+    "status": "Proposal",
+    "expectedCloseDate": "2027-01-14",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S046",
+    "customerId": "C046",
+    "title": "Demo opportunity 46",
+    "estimatedValue": 718.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-01",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S047",
+    "customerId": "C047",
+    "title": "Demo opportunity 47",
+    "estimatedValue": 732.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-02",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S048",
+    "customerId": "C048",
+    "title": "Demo opportunity 48",
+    "estimatedValue": 746.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-03",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S049",
+    "customerId": "C049",
+    "title": "Demo opportunity 49",
+    "estimatedValue": 760,
+    "status": "New",
+    "expectedCloseDate": "2026-12-04",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S050",
+    "customerId": "C050",
+    "title": "Demo opportunity 50",
+    "estimatedValue": 773.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-05",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S051",
+    "customerId": "C051",
+    "title": "Demo opportunity 51",
+    "estimatedValue": 787.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-06",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S052",
+    "customerId": "C052",
+    "title": "Demo opportunity 52",
+    "estimatedValue": 801.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-07",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S053",
+    "customerId": "C053",
+    "title": "Demo opportunity 53",
+    "estimatedValue": 815,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-08",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S054",
+    "customerId": "C054",
+    "title": "Demo opportunity 54",
+    "estimatedValue": 828.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-09",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S055",
+    "customerId": "C055",
+    "title": "Demo opportunity 55",
+    "estimatedValue": 842.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-10",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S056",
+    "customerId": "C056",
+    "title": "Demo opportunity 56",
+    "estimatedValue": 856.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-11",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S057",
+    "customerId": "C057",
+    "title": "Demo opportunity 57",
+    "estimatedValue": 870,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-12",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S058",
+    "customerId": "C058",
+    "title": "Demo opportunity 58",
+    "estimatedValue": 883.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-13",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S059",
+    "customerId": "C059",
+    "title": "Demo opportunity 59",
+    "estimatedValue": 897.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-14",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S060",
+    "customerId": "C060",
+    "title": "Demo opportunity 60",
+    "estimatedValue": 911.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-15",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S061",
+    "customerId": "C061",
+    "title": "Demo opportunity 61",
+    "estimatedValue": 925,
+    "status": "New",
+    "expectedCloseDate": "2026-12-16",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S062",
+    "customerId": "C062",
+    "title": "Demo opportunity 62",
+    "estimatedValue": 938.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-17",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S063",
+    "customerId": "C063",
+    "title": "Demo opportunity 63",
+    "estimatedValue": 952.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-18",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S064",
+    "customerId": "C064",
+    "title": "Demo opportunity 64",
+    "estimatedValue": 966.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-19",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S065",
+    "customerId": "C065",
+    "title": "Demo opportunity 65",
+    "estimatedValue": 980,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-20",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S066",
+    "customerId": "C066",
+    "title": "Demo opportunity 66",
+    "estimatedValue": 993.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-21",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S067",
+    "customerId": "C067",
+    "title": "Demo opportunity 67",
+    "estimatedValue": 1007.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-22",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S068",
+    "customerId": "C068",
+    "title": "Demo opportunity 68",
+    "estimatedValue": 1021.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-23",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S069",
+    "customerId": "C069",
+    "title": "Demo opportunity 69",
+    "estimatedValue": 1035,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-24",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S070",
+    "customerId": "C070",
+    "title": "Demo opportunity 70",
+    "estimatedValue": 1048.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-25",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S071",
+    "customerId": "C071",
+    "title": "Demo opportunity 71",
+    "estimatedValue": 1062.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-26",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S072",
+    "customerId": "C072",
+    "title": "Demo opportunity 72",
+    "estimatedValue": 1076.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-27",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S073",
+    "customerId": "C073",
+    "title": "Demo opportunity 73",
+    "estimatedValue": 1090,
+    "status": "New",
+    "expectedCloseDate": "2026-12-28",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S074",
+    "customerId": "C074",
+    "title": "Demo opportunity 74",
+    "estimatedValue": 1103.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-29",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S075",
+    "customerId": "C075",
+    "title": "Demo opportunity 75",
+    "estimatedValue": 1117.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-30",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S076",
+    "customerId": "C076",
+    "title": "Demo opportunity 76",
+    "estimatedValue": 1131.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-31",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S077",
+    "customerId": "C077",
+    "title": "Demo opportunity 77",
+    "estimatedValue": 1145,
+    "status": "Won",
+    "expectedCloseDate": "2027-01-01",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S078",
+    "customerId": "C078",
+    "title": "Demo opportunity 78",
+    "estimatedValue": 1158.75,
+    "status": "Lost",
+    "expectedCloseDate": "2027-01-02",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S079",
+    "customerId": "C079",
+    "title": "Demo opportunity 79",
+    "estimatedValue": 1172.5,
+    "status": "New",
+    "expectedCloseDate": "2027-01-03",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S080",
+    "customerId": "C080",
+    "title": "Demo opportunity 80",
+    "estimatedValue": 1186.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2027-01-04",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S081",
+    "customerId": "C081",
+    "title": "Demo opportunity 81",
+    "estimatedValue": 1200,
+    "status": "Proposal",
+    "expectedCloseDate": "2027-01-05",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S082",
+    "customerId": "C082",
+    "title": "Demo opportunity 82",
+    "estimatedValue": 1213.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2027-01-06",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S083",
+    "customerId": "C083",
+    "title": "Demo opportunity 83",
+    "estimatedValue": 1227.5,
+    "status": "Won",
+    "expectedCloseDate": "2027-01-07",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S084",
+    "customerId": "C084",
+    "title": "Demo opportunity 84",
+    "estimatedValue": 1241.25,
+    "status": "Lost",
+    "expectedCloseDate": "2027-01-08",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S085",
+    "customerId": "C085",
+    "title": "Demo opportunity 85",
+    "estimatedValue": 1255,
+    "status": "New",
+    "expectedCloseDate": "2027-01-09",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S086",
+    "customerId": "C086",
+    "title": "Demo opportunity 86",
+    "estimatedValue": 1268.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2027-01-10",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S087",
+    "customerId": "C087",
+    "title": "Demo opportunity 87",
+    "estimatedValue": 1282.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2027-01-11",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S088",
+    "customerId": "C088",
+    "title": "Demo opportunity 88",
+    "estimatedValue": 1296.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2027-01-12",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S089",
+    "customerId": "C089",
+    "title": "Demo opportunity 89",
+    "estimatedValue": 1310,
+    "status": "Won",
+    "expectedCloseDate": "2027-01-13",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S090",
+    "customerId": "C090",
+    "title": "Demo opportunity 90",
+    "estimatedValue": 1323.75,
+    "status": "Lost",
+    "expectedCloseDate": "2027-01-14",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S091",
+    "customerId": "C091",
+    "title": "Demo opportunity 91",
+    "estimatedValue": 1337.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-01",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S092",
+    "customerId": "C092",
+    "title": "Demo opportunity 92",
+    "estimatedValue": 1351.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-02",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S093",
+    "customerId": "C093",
+    "title": "Demo opportunity 93",
+    "estimatedValue": 1365,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-03",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S094",
+    "customerId": "C094",
+    "title": "Demo opportunity 94",
+    "estimatedValue": 1378.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-04",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S095",
+    "customerId": "C095",
+    "title": "Demo opportunity 95",
+    "estimatedValue": 1392.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-05",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S096",
+    "customerId": "C096",
+    "title": "Demo opportunity 96",
+    "estimatedValue": 1406.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-06",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S097",
+    "customerId": "C097",
+    "title": "Demo opportunity 97",
+    "estimatedValue": 1420,
+    "status": "New",
+    "expectedCloseDate": "2026-12-07",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S098",
+    "customerId": "C098",
+    "title": "Demo opportunity 98",
+    "estimatedValue": 1433.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-08",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S099",
+    "customerId": "C099",
+    "title": "Demo opportunity 99",
+    "estimatedValue": 1447.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-09",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S100",
+    "customerId": "C100",
+    "title": "Demo opportunity 100",
+    "estimatedValue": 1461.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-10",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S101",
+    "customerId": "C001",
+    "title": "Demo opportunity 101",
+    "estimatedValue": 1475,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-11",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S102",
+    "customerId": "C002",
+    "title": "Demo opportunity 102",
+    "estimatedValue": 1488.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-12",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S103",
+    "customerId": "C003",
+    "title": "Demo opportunity 103",
+    "estimatedValue": 1502.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-13",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S104",
+    "customerId": "C004",
+    "title": "Demo opportunity 104",
+    "estimatedValue": 1516.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-14",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S105",
+    "customerId": "C005",
+    "title": "Demo opportunity 105",
+    "estimatedValue": 1530,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-15",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S106",
+    "customerId": "C006",
+    "title": "Demo opportunity 106",
+    "estimatedValue": 1543.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-16",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S107",
+    "customerId": "C007",
+    "title": "Demo opportunity 107",
+    "estimatedValue": 1557.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-17",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S108",
+    "customerId": "C008",
+    "title": "Demo opportunity 108",
+    "estimatedValue": 1571.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-18",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S109",
+    "customerId": "C009",
+    "title": "Demo opportunity 109",
+    "estimatedValue": 1585,
+    "status": "New",
+    "expectedCloseDate": "2026-12-19",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S110",
+    "customerId": "C010",
+    "title": "Demo opportunity 110",
+    "estimatedValue": 1598.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-20",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S111",
+    "customerId": "C011",
+    "title": "Demo opportunity 111",
+    "estimatedValue": 1612.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-21",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S112",
+    "customerId": "C012",
+    "title": "Demo opportunity 112",
+    "estimatedValue": 1626.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-22",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S113",
+    "customerId": "C013",
+    "title": "Demo opportunity 113",
+    "estimatedValue": 1640,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-23",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S114",
+    "customerId": "C014",
+    "title": "Demo opportunity 114",
+    "estimatedValue": 1653.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-24",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S115",
+    "customerId": "C015",
+    "title": "Demo opportunity 115",
+    "estimatedValue": 1667.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-25",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S116",
+    "customerId": "C016",
+    "title": "Demo opportunity 116",
+    "estimatedValue": 1681.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-26",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S117",
+    "customerId": "C017",
+    "title": "Demo opportunity 117",
+    "estimatedValue": 1695,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-27",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S118",
+    "customerId": "C018",
+    "title": "Demo opportunity 118",
+    "estimatedValue": 1708.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-28",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S119",
+    "customerId": "C019",
+    "title": "Demo opportunity 119",
+    "estimatedValue": 1722.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-29",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S120",
+    "customerId": "C020",
+    "title": "Demo opportunity 120",
+    "estimatedValue": 1736.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-30",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S121",
+    "customerId": "C021",
+    "title": "Demo opportunity 121",
+    "estimatedValue": 1750,
+    "status": "New",
+    "expectedCloseDate": "2026-12-31",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S122",
+    "customerId": "C022",
+    "title": "Demo opportunity 122",
+    "estimatedValue": 1763.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2027-01-01",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S123",
+    "customerId": "C023",
+    "title": "Demo opportunity 123",
+    "estimatedValue": 1777.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2027-01-02",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S124",
+    "customerId": "C024",
+    "title": "Demo opportunity 124",
+    "estimatedValue": 1791.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2027-01-03",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S125",
+    "customerId": "C025",
+    "title": "Demo opportunity 125",
+    "estimatedValue": 1805,
+    "status": "Won",
+    "expectedCloseDate": "2027-01-04",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S126",
+    "customerId": "C026",
+    "title": "Demo opportunity 126",
+    "estimatedValue": 1818.75,
+    "status": "Lost",
+    "expectedCloseDate": "2027-01-05",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S127",
+    "customerId": "C027",
+    "title": "Demo opportunity 127",
+    "estimatedValue": 1832.5,
+    "status": "New",
+    "expectedCloseDate": "2027-01-06",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S128",
+    "customerId": "C028",
+    "title": "Demo opportunity 128",
+    "estimatedValue": 1846.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2027-01-07",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S129",
+    "customerId": "C029",
+    "title": "Demo opportunity 129",
+    "estimatedValue": 1860,
+    "status": "Proposal",
+    "expectedCloseDate": "2027-01-08",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S130",
+    "customerId": "C030",
+    "title": "Demo opportunity 130",
+    "estimatedValue": 1873.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2027-01-09",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S131",
+    "customerId": "C031",
+    "title": "Demo opportunity 131",
+    "estimatedValue": 1887.5,
+    "status": "Won",
+    "expectedCloseDate": "2027-01-10",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S132",
+    "customerId": "C032",
+    "title": "Demo opportunity 132",
+    "estimatedValue": 1901.25,
+    "status": "Lost",
+    "expectedCloseDate": "2027-01-11",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S133",
+    "customerId": "C033",
+    "title": "Demo opportunity 133",
+    "estimatedValue": 1915,
+    "status": "New",
+    "expectedCloseDate": "2027-01-12",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S134",
+    "customerId": "C034",
+    "title": "Demo opportunity 134",
+    "estimatedValue": 1928.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2027-01-13",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S135",
+    "customerId": "C035",
+    "title": "Demo opportunity 135",
+    "estimatedValue": 1942.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2027-01-14",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S136",
+    "customerId": "C036",
+    "title": "Demo opportunity 136",
+    "estimatedValue": 1956.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-01",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S137",
+    "customerId": "C037",
+    "title": "Demo opportunity 137",
+    "estimatedValue": 1970,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-02",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S138",
+    "customerId": "C038",
+    "title": "Demo opportunity 138",
+    "estimatedValue": 1983.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-03",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S139",
+    "customerId": "C039",
+    "title": "Demo opportunity 139",
+    "estimatedValue": 1997.5,
+    "status": "New",
+    "expectedCloseDate": "2026-12-04",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S140",
+    "customerId": "C040",
+    "title": "Demo opportunity 140",
+    "estimatedValue": 2011.25,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-05",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S141",
+    "customerId": "C041",
+    "title": "Demo opportunity 141",
+    "estimatedValue": 2025,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-06",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S142",
+    "customerId": "C042",
+    "title": "Demo opportunity 142",
+    "estimatedValue": 2038.75,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-07",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S143",
+    "customerId": "C043",
+    "title": "Demo opportunity 143",
+    "estimatedValue": 2052.5,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-08",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S144",
+    "customerId": "C044",
+    "title": "Demo opportunity 144",
+    "estimatedValue": 2066.25,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-09",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S145",
+    "customerId": "C045",
+    "title": "Demo opportunity 145",
+    "estimatedValue": 2080,
+    "status": "New",
+    "expectedCloseDate": "2026-12-10",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S146",
+    "customerId": "C046",
+    "title": "Demo opportunity 146",
+    "estimatedValue": 2093.75,
+    "status": "Contacted",
+    "expectedCloseDate": "2026-12-11",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S147",
+    "customerId": "C047",
+    "title": "Demo opportunity 147",
+    "estimatedValue": 2107.5,
+    "status": "Proposal",
+    "expectedCloseDate": "2026-12-12",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S148",
+    "customerId": "C048",
+    "title": "Demo opportunity 148",
+    "estimatedValue": 2121.25,
+    "status": "Negotiation",
+    "expectedCloseDate": "2026-12-13",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S149",
+    "customerId": "C049",
+    "title": "Demo opportunity 149",
+    "estimatedValue": 2135,
+    "status": "Won",
+    "expectedCloseDate": "2026-12-14",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "S150",
+    "customerId": "C050",
+    "title": "Demo opportunity 150",
+    "estimatedValue": 2148.75,
+    "status": "Lost",
+    "expectedCloseDate": "2026-12-15",
+    "notes": "Synthetic test record"
+  }
+]

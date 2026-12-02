@@ -1,0 +1,802 @@
+[
+  {
+    "id": "C001",
+    "name": "Demo Customer 001",
+    "email": "customer1@example.com",
+    "company": "Fictional Business 1",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C002",
+    "name": "Demo Customer 002",
+    "email": "customer2@example.com",
+    "company": "Fictional Business 2",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C003",
+    "name": "Demo Customer 003",
+    "email": "customer3@example.com",
+    "company": "Fictional Business 3",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C004",
+    "name": "Demo Customer 004",
+    "email": "customer4@example.com",
+    "company": "Fictional Business 4",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C005",
+    "name": "Demo Customer 005",
+    "email": "customer5@example.com",
+    "company": "Fictional Business 5",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C006",
+    "name": "Demo Customer 006",
+    "email": "customer6@example.com",
+    "company": "Fictional Business 6",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C007",
+    "name": "Demo Customer 007",
+    "email": "customer7@example.com",
+    "company": "Fictional Business 7",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C008",
+    "name": "Demo Customer 008",
+    "email": "customer8@example.com",
+    "company": "Fictional Business 8",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C009",
+    "name": "Demo Customer 009",
+    "email": "customer9@example.com",
+    "company": "Fictional Business 9",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C010",
+    "name": "Demo Customer 010",
+    "email": "customer10@example.com",
+    "company": "Fictional Business 10",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C011",
+    "name": "Demo Customer 011",
+    "email": "customer11@example.com",
+    "company": "Fictional Business 11",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C012",
+    "name": "Demo Customer 012",
+    "email": "customer12@example.com",
+    "company": "Fictional Business 12",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C013",
+    "name": "Demo Customer 013",
+    "email": "customer13@example.com",
+    "company": "Fictional Business 13",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C014",
+    "name": "Demo Customer 014",
+    "email": "customer14@example.com",
+    "company": "Fictional Business 14",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C015",
+    "name": "Demo Customer 015",
+    "email": "customer15@example.com",
+    "company": "Fictional Business 15",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C016",
+    "name": "Demo Customer 016",
+    "email": "customer16@example.com",
+    "company": "Fictional Business 16",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C017",
+    "name": "Demo Customer 017",
+    "email": "customer17@example.com",
+    "company": "Fictional Business 17",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C018",
+    "name": "Demo Customer 018",
+    "email": "customer18@example.com",
+    "company": "Fictional Business 18",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C019",
+    "name": "Demo Customer 019",
+    "email": "customer19@example.com",
+    "company": "Fictional Business 19",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C020",
+    "name": "Demo Customer 020",
+    "email": "customer20@example.com",
+    "company": "Fictional Business 20",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C021",
+    "name": "Demo Customer 021",
+    "email": "customer21@example.com",
+    "company": "Fictional Business 1",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C022",
+    "name": "Demo Customer 022",
+    "email": "customer22@example.com",
+    "company": "Fictional Business 2",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C023",
+    "name": "Demo Customer 023",
+    "email": "customer23@example.com",
+    "company": "Fictional Business 3",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C024",
+    "name": "Demo Customer 024",
+    "email": "customer24@example.com",
+    "company": "Fictional Business 4",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C025",
+    "name": "Demo Customer 025",
+    "email": "customer25@example.com",
+    "company": "Fictional Business 5",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C026",
+    "name": "Demo Customer 026",
+    "email": "customer26@example.com",
+    "company": "Fictional Business 6",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C027",
+    "name": "Demo Customer 027",
+    "email": "customer27@example.com",
+    "company": "Fictional Business 7",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C028",
+    "name": "Demo Customer 028",
+    "email": "customer28@example.com",
+    "company": "Fictional Business 8",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C029",
+    "name": "Demo Customer 029",
+    "email": "customer29@example.com",
+    "company": "Fictional Business 9",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C030",
+    "name": "Demo Customer 030",
+    "email": "customer30@example.com",
+    "company": "Fictional Business 10",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C031",
+    "name": "Demo Customer 031",
+    "email": "customer31@example.com",
+    "company": "Fictional Business 11",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C032",
+    "name": "Demo Customer 032",
+    "email": "customer32@example.com",
+    "company": "Fictional Business 12",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C033",
+    "name": "Demo Customer 033",
+    "email": "customer33@example.com",
+    "company": "Fictional Business 13",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C034",
+    "name": "Demo Customer 034",
+    "email": "customer34@example.com",
+    "company": "Fictional Business 14",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C035",
+    "name": "Demo Customer 035",
+    "email": "customer35@example.com",
+    "company": "Fictional Business 15",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C036",
+    "name": "Demo Customer 036",
+    "email": "customer36@example.com",
+    "company": "Fictional Business 16",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C037",
+    "name": "Demo Customer 037",
+    "email": "customer37@example.com",
+    "company": "Fictional Business 17",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C038",
+    "name": "Demo Customer 038",
+    "email": "customer38@example.com",
+    "company": "Fictional Business 18",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C039",
+    "name": "Demo Customer 039",
+    "email": "customer39@example.com",
+    "company": "Fictional Business 19",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C040",
+    "name": "Demo Customer 040",
+    "email": "customer40@example.com",
+    "company": "Fictional Business 20",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C041",
+    "name": "Demo Customer 041",
+    "email": "customer41@example.com",
+    "company": "Fictional Business 1",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C042",
+    "name": "Demo Customer 042",
+    "email": "customer42@example.com",
+    "company": "Fictional Business 2",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C043",
+    "name": "Demo Customer 043",
+    "email": "customer43@example.com",
+    "company": "Fictional Business 3",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C044",
+    "name": "Demo Customer 044",
+    "email": "customer44@example.com",
+    "company": "Fictional Business 4",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C045",
+    "name": "Demo Customer 045",
+    "email": "customer45@example.com",
+    "company": "Fictional Business 5",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C046",
+    "name": "Demo Customer 046",
+    "email": "customer46@example.com",
+    "company": "Fictional Business 6",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C047",
+    "name": "Demo Customer 047",
+    "email": "customer47@example.com",
+    "company": "Fictional Business 7",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C048",
+    "name": "Demo Customer 048",
+    "email": "customer48@example.com",
+    "company": "Fictional Business 8",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C049",
+    "name": "Demo Customer 049",
+    "email": "customer49@example.com",
+    "company": "Fictional Business 9",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C050",
+    "name": "Demo Customer 050",
+    "email": "customer50@example.com",
+    "company": "Fictional Business 10",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C051",
+    "name": "Demo Customer 051",
+    "email": "customer51@example.com",
+    "company": "Fictional Business 11",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C052",
+    "name": "Demo Customer 052",
+    "email": "customer52@example.com",
+    "company": "Fictional Business 12",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C053",
+    "name": "Demo Customer 053",
+    "email": "customer53@example.com",
+    "company": "Fictional Business 13",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C054",
+    "name": "Demo Customer 054",
+    "email": "customer54@example.com",
+    "company": "Fictional Business 14",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C055",
+    "name": "Demo Customer 055",
+    "email": "customer55@example.com",
+    "company": "Fictional Business 15",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C056",
+    "name": "Demo Customer 056",
+    "email": "customer56@example.com",
+    "company": "Fictional Business 16",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C057",
+    "name": "Demo Customer 057",
+    "email": "customer57@example.com",
+    "company": "Fictional Business 17",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C058",
+    "name": "Demo Customer 058",
+    "email": "customer58@example.com",
+    "company": "Fictional Business 18",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C059",
+    "name": "Demo Customer 059",
+    "email": "customer59@example.com",
+    "company": "Fictional Business 19",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C060",
+    "name": "Demo Customer 060",
+    "email": "customer60@example.com",
+    "company": "Fictional Business 20",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C061",
+    "name": "Demo Customer 061",
+    "email": "customer61@example.com",
+    "company": "Fictional Business 1",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C062",
+    "name": "Demo Customer 062",
+    "email": "customer62@example.com",
+    "company": "Fictional Business 2",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C063",
+    "name": "Demo Customer 063",
+    "email": "customer63@example.com",
+    "company": "Fictional Business 3",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C064",
+    "name": "Demo Customer 064",
+    "email": "customer64@example.com",
+    "company": "Fictional Business 4",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C065",
+    "name": "Demo Customer 065",
+    "email": "customer65@example.com",
+    "company": "Fictional Business 5",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C066",
+    "name": "Demo Customer 066",
+    "email": "customer66@example.com",
+    "company": "Fictional Business 6",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C067",
+    "name": "Demo Customer 067",
+    "email": "customer67@example.com",
+    "company": "Fictional Business 7",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C068",
+    "name": "Demo Customer 068",
+    "email": "customer68@example.com",
+    "company": "Fictional Business 8",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C069",
+    "name": "Demo Customer 069",
+    "email": "customer69@example.com",
+    "company": "Fictional Business 9",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C070",
+    "name": "Demo Customer 070",
+    "email": "customer70@example.com",
+    "company": "Fictional Business 10",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C071",
+    "name": "Demo Customer 071",
+    "email": "customer71@example.com",
+    "company": "Fictional Business 11",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C072",
+    "name": "Demo Customer 072",
+    "email": "customer72@example.com",
+    "company": "Fictional Business 12",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C073",
+    "name": "Demo Customer 073",
+    "email": "customer73@example.com",
+    "company": "Fictional Business 13",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C074",
+    "name": "Demo Customer 074",
+    "email": "customer74@example.com",
+    "company": "Fictional Business 14",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C075",
+    "name": "Demo Customer 075",
+    "email": "customer75@example.com",
+    "company": "Fictional Business 15",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C076",
+    "name": "Demo Customer 076",
+    "email": "customer76@example.com",
+    "company": "Fictional Business 16",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C077",
+    "name": "Demo Customer 077",
+    "email": "customer77@example.com",
+    "company": "Fictional Business 17",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C078",
+    "name": "Demo Customer 078",
+    "email": "customer78@example.com",
+    "company": "Fictional Business 18",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C079",
+    "name": "Demo Customer 079",
+    "email": "customer79@example.com",
+    "company": "Fictional Business 19",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C080",
+    "name": "Demo Customer 080",
+    "email": "customer80@example.com",
+    "company": "Fictional Business 20",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C081",
+    "name": "Demo Customer 081",
+    "email": "customer81@example.com",
+    "company": "Fictional Business 1",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C082",
+    "name": "Demo Customer 082",
+    "email": "customer82@example.com",
+    "company": "Fictional Business 2",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C083",
+    "name": "Demo Customer 083",
+    "email": "customer83@example.com",
+    "company": "Fictional Business 3",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C084",
+    "name": "Demo Customer 084",
+    "email": "customer84@example.com",
+    "company": "Fictional Business 4",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C085",
+    "name": "Demo Customer 085",
+    "email": "customer85@example.com",
+    "company": "Fictional Business 5",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C086",
+    "name": "Demo Customer 086",
+    "email": "customer86@example.com",
+    "company": "Fictional Business 6",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C087",
+    "name": "Demo Customer 087",
+    "email": "customer87@example.com",
+    "company": "Fictional Business 7",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C088",
+    "name": "Demo Customer 088",
+    "email": "customer88@example.com",
+    "company": "Fictional Business 8",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C089",
+    "name": "Demo Customer 089",
+    "email": "customer89@example.com",
+    "company": "Fictional Business 9",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C090",
+    "name": "Demo Customer 090",
+    "email": "customer90@example.com",
+    "company": "Fictional Business 10",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C091",
+    "name": "Demo Customer 091",
+    "email": "customer91@example.com",
+    "company": "Fictional Business 11",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C092",
+    "name": "Demo Customer 092",
+    "email": "customer92@example.com",
+    "company": "Fictional Business 12",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C093",
+    "name": "Demo Customer 093",
+    "email": "customer93@example.com",
+    "company": "Fictional Business 13",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C094",
+    "name": "Demo Customer 094",
+    "email": "customer94@example.com",
+    "company": "Fictional Business 14",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C095",
+    "name": "Demo Customer 095",
+    "email": "customer95@example.com",
+    "company": "Fictional Business 15",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C096",
+    "name": "Demo Customer 096",
+    "email": "customer96@example.com",
+    "company": "Fictional Business 16",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C097",
+    "name": "Demo Customer 097",
+    "email": "customer97@example.com",
+    "company": "Fictional Business 17",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C098",
+    "name": "Demo Customer 098",
+    "email": "customer98@example.com",
+    "company": "Fictional Business 18",
+    "status": "Lead",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C099",
+    "name": "Demo Customer 099",
+    "email": "customer99@example.com",
+    "company": "Fictional Business 19",
+    "status": "Inactive",
+    "notes": "Synthetic test record"
+  },
+  {
+    "id": "C100",
+    "name": "Demo Customer 100",
+    "email": "customer100@example.com",
+    "company": "Fictional Business 20",
+    "status": "Active",
+    "notes": "Synthetic test record"
+  }
+]

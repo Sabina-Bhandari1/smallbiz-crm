@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {summarise,isDateOnly} from '../src/rules.js';
+import fs from 'node:fs';
+const read=name=>JSON.parse(fs.readFileSync(new URL('../../data/'+name+'.json',import.meta.url),'utf8'));
+test('valid calendar dates',()=>{assert.equal(isDateOnly('2024-02-29'),true);assert.equal(isDateOnly('2026-02-29'),false);assert.equal(isDateOnly('2026-13-01'),false);assert.equal(isDateOnly('2026-12-1'),false);});
+test('empty workspace',()=>{const s=summarise([],[],[],'2026-12-01');assert.equal(s.totalCustomers,0);assert.equal(s.pipelineValue,0);assert.equal(s.overdueTasks,0);});
+test('closed sales excluded and cents preserved',()=>{const s=summarise([],[{status:'New',estimatedValue:0.1},{status:'Proposal',estimatedValue:0.2},{status:'Won',estimatedValue:10},{status:'Lost',estimatedValue:20}],[],'2026-12-01');assert.equal(s.pipelineValue,0.3);assert.equal(s.activeOpportunities,2);});
+test('overdue count includes more than five; today not overdue; completed excluded',()=>{const tasks=[...Array.from({length:8},()=>({status:'Pending',dueDate:'2026-11-30'})),{status:'Completed',dueDate:'2026-11-29'},{status:'In Progress',dueDate:'2026-12-01'}];const s=summarise([],[],tasks,'2026-12-01');assert.equal(s.overdueTasks,8);assert.equal(s.outstandingTasks,9);assert.equal(s.upcomingTasks.length,5);});
+test('task completion changes counts',()=>{const t={status:'Pending',dueDate:'2026-11-30'};assert.equal(summarise([],[],[t],'2026-12-01').outstandingTasks,1);assert.equal(summarise([],[],[{...t,status:'Completed'}],'2026-12-01').outstandingTasks,0);});
+test('450 fictional records have valid links and reports match independent reference',()=>{const c=read('customers'),o=read('opportunities'),t=read('tasks');assert.deepEqual([c.length,o.length,t.length],[100,150,200]);const ids=new Set(c.map(r=>r.id));assert.equal(ids.size,100);assert.ok([...o,...t].every(r=>ids.has(r.customerId)));const s=summarise(c,o,t,'2026-12-01');assert.equal(s.activeOpportunities,100);assert.equal(s.outstandingTasks,134);assert.equal(s.pipelineValue,o.filter(r=>['New','Contacted','Proposal','Negotiation'].includes(r.status)).map(r=>Math.round(r.estimatedValue*100)).reduce((a,b)=>a+b,0)/100);assert.equal(s.overdueTasks,t.filter(r=>r.status!=='Completed'&&r.dueDate<'2026-12-01').length);});
